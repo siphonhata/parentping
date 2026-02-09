@@ -6,7 +6,10 @@
       "WebFetch(domain:a-better-africa.com)",
       "WebFetch(domain:www.school-register.co.za)",
       "WebFetch(domain:www.tiktok.com)",
-      "WebFetch(domain:x.com)"
+      "WebFetch(domain:x.com)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(ls -la \"d:\\\\Abuti Small\\\\parentping\\\\public\\\\icons\"\" && echo \"---\" && ls -la \"d:Abuti Smallparentpingpublicsw.js\" && echo \"---\" && ls -la \"d:Abuti Smallparentpingpublicmanifest.json \")"
     ]
   }
 }
