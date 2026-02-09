@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 10 npx next dev:*)",
+      "Bash(taskkill:*)",
+      "WebFetch(domain:a-better-africa.com)",
+      "WebFetch(domain:www.school-register.co.za)",
+      "WebFetch(domain:www.tiktok.com)",
+      "WebFetch(domain:x.com)"
+    ]
+  }
+}
